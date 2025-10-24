@@ -1,0 +1,26 @@
+Implemente um programa em Python que funcione como um pequeno sistema de
+ gestão de stock de uma loja.
+O programa deve permitir ao utilizador:
+- inserir informações sobre três produtos
+- calcular o valor total de cada produto em stock
+- apresentar o valor total de todo o stock da loja.
+
+⚙ Especificações do programa
+
+O programa deve solicitar ao utilizador os seguintes dados para três produtos:
+Nome do produto (tipo str);
+Preço unitário (tipo float);
+Quantidade em stock (tipo int).
+
+Para cada produto, o programa deve:
+Calcular o valor total em stock desse produto (preço × quantidade);
+Guardar esses valores para apresentar mais tarde.
+
+Após inserir os dados dos três produtos, o programa deve:
+Exibir um resumo do stock, mostrando para cada item:
+Nome do produto
+Preço unitário (€)
+Quantidade em stock
+Valor total desse item em euros
+Exibir no final o valor total do stock da loja (a soma dos valores de
+todos os produtos).

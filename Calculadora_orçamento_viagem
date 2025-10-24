@@ -1,0 +1,15 @@
+Implemente um programa em Python que ajude uma pessoa a calcular quanto vai gastar numa viagem.
+
+O programa deve:
+    Pedir ao utilizador o destino da viagem (ex.: Lisboa, Madrid, Paris).
+    Pedir a distância até ao destino em quilómetros.
+    Pedir o preço do combustível por litro (em euros).
+    Pedir o consumo médio do carro (quantos litros gasta por 100 km).
+    Pedir o número de dias de estadia e o custo médio diário do hotel.
+
+Por fim, deve mostrar no ecrã um pequeno resumo:
+    Destino: Paris
+    Distância: 1200 km
+    Custo com combustível: 144.0 €
+    Custo com hotel: 300.0 €
+    Custo total da viagem: 444.0 €
